@@ -20,3 +20,5 @@ app:
     target: ${TEMPORAL_TARGET:127.0.0.1:7233}
     namespace: ${TEMPORAL_NAMESPACE:default}
     task-queue: ${TEMPORAL_TASK_QUEUE:order-task-queue}
+    worker:
+      enabled: ${TEMPORAL_WORKER_ENABLED:true}
