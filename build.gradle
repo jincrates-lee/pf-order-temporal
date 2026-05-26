@@ -1,0 +1,30 @@
+plugins {
+    id "java"
+    id "application"
+}
+
+group = "com.example"
+version = "0.0.1-SNAPSHOT"
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    mainClass = "com.example.order.OrderApplication"
+}
+
+dependencies {
+    implementation "org.springframework.boot:spring-boot-starter-web:3.5.14"
+    implementation "io.temporal:temporal-sdk:1.35.0"
+
+    testImplementation "org.springframework.boot:spring-boot-starter-test:3.5.14"
+    testImplementation "io.temporal:temporal-testing:1.35.0"
+    testRuntimeOnly "org.junit.platform:junit-platform-launcher:1.12.2"
+}
+
+tasks.named("test") {
+    useJUnitPlatform()
+}

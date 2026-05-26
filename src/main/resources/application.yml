@@ -1,0 +1,8 @@
+app:
+  temporal:
+    target: localhost:7233
+    namespace: default
+    task-queue: ORDER_TASK_QUEUE
+
+server:
+  port: 8080
